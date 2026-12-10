@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796921474481,
+      "tag": "0000_smashdown_cloud_accounts_rooms",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796921542645,
+      "tag": "0001_smashdown_guest_sessions_and_auth_limits",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796921613917,
+      "tag": "0002_smashdown_atomic_guest_stats_and_room_capacity",
+      "breakpoints": true
+    }
+  ]
+}

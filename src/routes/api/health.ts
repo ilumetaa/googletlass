@@ -1,0 +1,2 @@
+import { createFileRoute } from '@tanstack/react-router';
+export const Route = createFileRoute('/api/health')({server:{handlers:{GET:async()=>{try{const {supabaseAdmin}=await import('@/integrations/supabase/client.server');const {error}=await supabaseAdmin.from('mp_rooms').select('code').limit(1);return Response.json({ok:!error},{status:error?503:200,headers:{'Cache-Control':'no-store'}});}catch{return Response.json({ok:false},{status:503});}}}}});

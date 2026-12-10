@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "schema",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "records",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Existing PostgreSQL application and user exports needed"
+  },
+  {
+    "capability": "auth identities",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Existing PostgreSQL application and user exports needed"
+  },
+  {
+    "capability": "authorization",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "not detected",
+    "status": "inspected",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "external providers",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "not detected",
+    "status": "inspected",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "callbacks",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "not detected",
+    "status": "inspected",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "webhooks",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "not detected",
+    "status": "inspected",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "schedules",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "not detected",
+    "status": "inspected",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "secrets",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "not detected",
+    "status": "inspected",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "cutover",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify"
+  },
+  {
+    "capability": "verification",
+    "source": "uploaded SMASHDOWN code archive",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify"
+  }
+]

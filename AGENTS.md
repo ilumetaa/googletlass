@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Game assembly
+- Keep the supplied DOM-driven Three.js game under `src/game`, loaded lazily behind ClientOnly, so WebGL and document access never execute during SSR.
+- Preserve the source game's pixel design and scoped game styles rather than replacing its menus.
+- Persist multiplayer snapshots with version-checked database commits; never retain authoritative rooms in server globals, because published workers are stateless.
+- Use Cloud Auth for registered accounts and verified email ownership for legacy profile linking; guest game sessions are separate from Auth identities.

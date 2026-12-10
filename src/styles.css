@@ -8,6 +8,10 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "./game/smashdown.css";
+@import "./game/pixel-menu.css";
+@import "./game/inventory.css";
+@import "./game/multiplayer.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -154,3 +158,12 @@
     color: var(--color-foreground);
   }
 }
+
+:root { --background: oklch(0.16 0.015 270); --foreground: oklch(0.96 0.006 260); --primary: oklch(0.78 0.16 58); --primary-foreground: oklch(0.16 0.015 270); }
+.game-mount, .game-loading, .game-error { position: fixed; inset: 0; }
+.game-loading, .game-error { display: flex; align-items: center; justify-content: center; background: var(--background); color: var(--foreground); font-family: 'Press Start 2P', monospace; }
+.game-error { z-index: 1000; flex-direction: column; gap: 24px; padding: 24px; text-align: center; }
+.game-error h1 { font-size: 16px; color: var(--primary); }
+.game-error p { font-size: 10px; line-height: 2; }
+.account-setup { display: flex; flex-direction: column; gap: 16px; width: min(360px, 100%); font-size: 10px; }
+.account-setup input { background: var(--background); color: var(--foreground); border: 2px solid var(--primary); padding: 14px; user-select: text; }

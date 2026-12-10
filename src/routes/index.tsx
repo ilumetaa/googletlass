@@ -1,23 +1,15 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
+import { lazy, Suspense } from 'react';
+import { ClientOnly, createFileRoute } from '@tanstack/react-router';
+const GameApp = lazy(() => import('@/game/GameApp'));
+export const Route = createFileRoute('/')({
+  head: () => ({ meta: [
+    { title: 'SMASHDOWN — Voxel Demolition' },
+    { name: 'description', content: 'Smash voxel worlds, customize your weapons and gear, and join multiplayer demolition rooms.' },
+    { property: 'og:title', content: 'SMASHDOWN — Voxel Demolition' },
+    { property: 'og:description', content: 'Voxel demolition with weapons, gear, and multiplayer rooms.' },
+    { property: 'og:type', content: 'website' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+  ] }),
   component: Index,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
+function Index() { return <ClientOnly fallback={<div className="game-loading">SMASHDOWN</div>}><Suspense fallback={<div className="game-loading">SMASHDOWN</div>}><GameApp /></Suspense></ClientOnly>; }
